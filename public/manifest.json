@@ -1,0 +1,9 @@
+{
+  "short_name": "ChemStock",
+  "name": "ChemStock AI",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#080d1a",
+  "background_color": "#080d1a",
+  "icons": []
+}

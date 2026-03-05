@@ -1,0 +1,17 @@
+:root {
+  --bg:#060b18; --surf:#0d1425; --surf2:#131d30; --surf3:#1a263d;
+  --border:rgba(255,255,255,0.06); --border2:rgba(255,255,255,0.12);
+  --accent:#00e5b4; --blue:#4d9fff; --warn:#ffb344; --danger:#ff5c5c; --purple:#b48dff;
+  --text:#eef2ff; --text2:#7a8caa; --text3:#3d4f6a;
+  --safe-t:env(safe-area-inset-top,0px); --safe-b:env(safe-area-inset-bottom,0px);
+  --r:12px; --r2:18px;
+  --font-h:'Syne',sans-serif; --font-m:'DM Mono',monospace; --font-b:'DM Sans',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body,#root{height:100%;font-family:var(--font-b);color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased;overscroll-behavior:none}
+button{font-family:var(--font-b);cursor:pointer} input{font-family:var(--font-b)}
+::-webkit-scrollbar{width:3px} ::-webkit-scrollbar-track{background:transparent} ::-webkit-scrollbar-thumb{background:var(--surf3);border-radius:2px}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes slideUp{from{transform:translateY(100%);opacity:0}to{transform:translateY(0);opacity:1}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.35}}
